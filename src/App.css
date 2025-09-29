@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+
+* {
+  margin: 0;
+}
+
+.header-content {
+  width: 1310px;
+  height: 60px;
+  border-bottom: 1px solid #55555566;
+}
+
+.Header {
+  width: 191px;
+  height: 28px;
+  margin-top: 26px;
+  margin-left: 121px;
+  font-family: "Arimo", sans-serif;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #000000;
+}
+
+.name p {
+  width: 406px;
+  height: 55px;
+  margin-left: 121px;
+  margin-top: 20px;
+  font-family: "Arimo,sans-serif";
+  font-weight: 700px;
+  font-size: 48px;
+  line-height: 100%;
+  font-style: bold;
+
+}
+
+.expense-container {
+  display: flex;
+  gap: 20px;
+  width: 1150px;
+  height: 150px;
+  margin-top: 10px;
+  margin-left: 120px;
+  background-color: #f5f7fa;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.25);
+}
+
+.expense-item {
+  width: 340px;
+  height: 110px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.25);
+  margin: auto;
+  transition: 0.3s;
+  text-align: center;
+  align-content: center;
+  line-height: 30px;
+}
+
+.expense-item:hover {
+  transform: translateY(-6px);
+  /* box-shadow: 0px 0px 2px 4px(0, 0, 0, 0.2); */
+}
+.expense-summary{
+font-family: "Arima, sans-serverf";
+color: #B5B5B5;
+font-size: 24px;
+}
+.expense-item .amount{
+font-family: "Arimo, sans-serif";
+font-style: bold;
+font-size: 30px;
+font-weight: 700;
+}
+
