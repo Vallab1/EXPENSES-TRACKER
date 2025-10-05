@@ -1,11 +1,11 @@
 import { useState } from "react";
 
 function BudgetApp() {
-    // useState hook → creates reactive state variables
-    const [totalBudget, setTotalBudget] = useState(2000);   // initial budget = 2000
-    const [totalExpense, setTotalExpense] = useState(1250); // initial expense = 1250
+    
+    const [totalBudget, setTotalBudget] = useState(2000);   
+    const [totalExpense, setTotalExpense] = useState(1250); // 
 
-    // Derived value (not in state, just calculated)
+    
     const remainingBudget = totalBudget - totalExpense;
 
     return (

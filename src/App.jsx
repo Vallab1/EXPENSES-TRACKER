@@ -3,6 +3,7 @@ import"./App.css";
 import Expense from "./Components/Expense";
 import ExpenseNav from "./Components/ExpenseNav";
 import '@fortawesome/fontawesome-free/css/all.min.css';
+import AddBudget from "./Components/AddBudget";
 
 
 function App(){
@@ -11,6 +12,7 @@ function App(){
       <Header/>
       <Expense/>
       <ExpenseNav/>
+      <AddBudget/>
     </div>
   );
 };
