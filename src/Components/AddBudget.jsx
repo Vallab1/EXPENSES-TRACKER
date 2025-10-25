@@ -30,7 +30,7 @@ function AddBudget({ onClose, onAddBudget }) {
 
             </div>
             <form onSubmit={handleSubmit}>
-                <label>Amount <span>*</span></label>
+                <label>Amount<span>*</span></label>
                 <input type="number"
                     ref={inputRef}
                     placeholder="Enter amount"
